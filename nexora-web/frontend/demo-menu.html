@@ -6,48 +6,51 @@
 <title>Demo del menú digital QR | Nexora CABA</title>
 <meta name="claude:search" content="Demo interactiva de un menú digital para un café de ejemplo. Se puede cambiar de categoría, buscar platos, ver el detalle y probar el modo dueño para editar precios. Todos los datos son inventados. Es una muestra de cómo funciona el menú QR de una agencia de CABA.">
 <meta name="description" content="Probá una demo del menú digital QR para restaurantes y cafés de CABA: categorías, buscador y precios que el dueño cambia sin reimprimir. Datos de ejemplo.">
-<meta name="theme-color" content="#0B1F3A">
+<meta name="theme-color" content="#060a18">
 <link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@700&display=swap">
 <link rel="stylesheet" href="css/estilos.css">
 <style>
 .demo-wrap{display:grid;gap:32px;align-items:start}
 @media (min-width:860px){.demo-wrap{grid-template-columns:380px 1fr}}
-.dm{margin:0 auto;width:100%;max-width:360px;border:10px solid #1B3358;border-radius:36px;background:#fff;color:#0B1F3A;padding:18px 16px 20px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.dm{margin:0 auto;width:100%;max-width:360px;border:8px solid var(--raised);border-radius:40px;background:var(--bg);color:var(--text);padding:28px 18px 20px;box-shadow:0 30px 80px rgba(77,125,255,.35)}
 .dm *{box-sizing:border-box}
-.dm-k{margin:0;font-size:11px;color:#4A5568;text-align:center;letter-spacing:.05em}
-.dm-n{margin:2px 0 12px;font-weight:800;font-size:22px;text-align:center}
-.dm-s{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid #8794A8;border-radius:10px;background:#fff;color:#0B1F3A}
+.dm-k{margin:0;font:500 11px/1 var(--mono);color:var(--muted);letter-spacing:.06em}
+.dm-n{margin:6px 0 14px;font:700 24px/1.1 var(--display)}
+.dm-s{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text)}
 .dm-tabs{display:flex;gap:6px;margin:12px 0;overflow-x:auto;padding-bottom:4px}
-.dm-tab{flex:none;font:inherit;font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;border:1px solid #DDE3EC;background:#fff;color:#0B1F3A;cursor:pointer}
-.dm-tab[aria-pressed="true"]{background:#1E5EFF;border-color:#1E5EFF;color:#fff}
+.dm-tab{flex:none;font:500 12px/1 var(--body);padding:8px 13px;border-radius:999px;border:0;background:var(--raised);color:var(--text);cursor:pointer;min-height:32px}
+.dm-tab[aria-pressed="true"]{background:var(--lime);color:var(--on-accent)}
 .dm-list{list-style:none;margin:0;padding:0;min-height:200px}
-.dm-item{border-bottom:1px solid #DDE3EC}
-.dm-row{width:100%;display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;font:inherit;font-size:15px;padding:12px 0;background:none;border:0;color:#0B1F3A;cursor:pointer}
+.dm-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:0 14px;margin-bottom:8px}
+.dm-row{width:100%;display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;font:inherit;font-size:15px;padding:12px 0;background:none;border:0;color:var(--text);cursor:pointer}
 .dm-row b{font-weight:700}
-.dm-p{white-space:nowrap;font-weight:700}
-.dm-d{margin:0 0 12px;font-size:13px;color:#4A5568}
+.dm-p{white-space:nowrap;font:500 13px/1 var(--mono);color:var(--lime)}
+.dm-d{margin:0 0 12px;font-size:13px;color:var(--muted)}
 .dm-edit{display:flex;align-items:center;gap:6px;padding:8px 0}
 .dm-edit span{flex:1;font-size:15px;font-weight:700}
-.dm-edit input{width:100px;font:inherit;font-size:15px;padding:8px;border:1px solid #8794A8;border-radius:8px;text-align:right;color:#0B1F3A;background:#fff}
-.dm-vacio{padding:24px 0;text-align:center;color:#4A5568;font-size:14px}
-.dm-r{margin-top:14px;width:100%;font:inherit;font-weight:700;font-size:13px;background:#E6EEFF;color:#0B1F3A;border:0;border-radius:12px;padding:12px;cursor:pointer}
-.dm-msg{margin:10px 0 0;font-size:13px;background:#FFF7DB;color:#5B4600;border-radius:10px;padding:10px 12px}
+.dm-edit input{width:100px;font:inherit;font-size:15px;padding:8px;border:1px solid var(--line);border-radius:8px;text-align:right;color:var(--text);background:var(--bg)}
+.dm-vacio{padding:24px 0;text-align:center;color:var(--muted);font-size:14px}
+.dm-r{margin-top:14px;width:100%;font:inherit;font-weight:700;font-size:13px;background:var(--lime);color:var(--on-accent);border:0;border-radius:999px;padding:13px;cursor:pointer}
+.dm-msg{margin:10px 0 0;font-size:13px;background:var(--raised);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .panel h2{margin-top:0}
-.panel ul{padding-left:20px}
-.panel li{margin:8px 0}
-.aviso{display:inline-block;background:var(--soft);color:var(--text);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;margin:0 0 16px}
+.panel ul{padding:0;list-style:none;color:var(--muted)}
+.panel li{margin:10px 0;padding-left:26px;position:relative}.panel li::before{content:"✓";position:absolute;left:0;color:var(--lime)}
+.aviso{display:inline-block;border:1px dashed var(--line);color:var(--muted);border-radius:999px;padding:8px 14px;font:500 12px/1.3 var(--mono);letter-spacing:.04em;margin:0 0 20px}
 .sw{display:flex;align-items:center;gap:10px;font-weight:700;margin:20px 0 8px;cursor:pointer}
-.sw input{width:22px;height:22px}
+.sw input{width:22px;height:22px;accent-color:var(--lime)}
 </style>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="top">
 <nav class="nav wrap" aria-label="Principal">
-<a class="logo" href="index.html" aria-label="Nexora, inicio"><img src="assets/logo-mark.png" alt="" width="57" height="30"><span class="wm">NEXORA</span></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+<a class="logo" href="index.html" aria-label="Nexora, inicio">nexora<i></i></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">MENÚ</button>
 <ul id="menu" class="menu"><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="qr-para-negocios.html" aria-current="page">QR para negocios</a></li><li><a href="como-trabajamos.html">Cómo trabajamos</a></li><li><a href="contacto.html">Contacto</a></li></ul>
-<a class="btn btn-sm nav-cta" href="contacto.html">Pedí tu presupuesto</a>
+<a class="btn btn-sm nav-cta" href="https://wa.me/541134259272?text=Hola%20Nexora%2C%20quiero%20pedir%20un%20presupuesto%20para%20mi%20local.">WhatsApp</a>
 </nav>
 </header>
 <main id="contenido">
@@ -76,20 +79,20 @@
 <li>Cambiás precios y platos cuando quieras.</li>
 <li>El QR de reseñas lleva a tu perfil de Google en un toque.</li>
 </ul>
-<p><button class="btn btn-ghost" id="dm-reset" type="button" style="color:var(--text);border-color:var(--blue)">Volver a los precios originales</button></p>
+<p><button class="btn btn-ghost" id="dm-reset" type="button">Volver a los precios originales</button></p>
 <a class="btn btn-cyan" href="qr-para-negocios.html#calculador">Calculá tu presupuesto</a>
 </div>
 </div></section>
 </main>
 <footer class="foot">
 <div class="wrap foot-grid">
-<div><p class="logo"><img src="assets/logo-mark.png" alt="" width="57" height="30"><span class="wm">NEXORA</span></p><p>Agencia digital en CABA.</p></div>
+<div><p class="logo">nexora<i></i></p><p>Agencia digital en CABA.</p></div>
 <div><p class="foot-t">Contacto</p>
 <p>WhatsApp: <a href="https://wa.me/541134259272?text=Hola%20Nexora%2C%20quiero%20pedir%20un%20presupuesto">+54 11 3425-9272</a></p></div>
 <div><p class="foot-t">Condiciones</p>
 <p>Trabajamos en CABA. Lunes a viernes de 10 a 12:30 y de 13:30 a 20 h. Sábados de 16 a 20 h.</p><p>Precio final, sin IVA discriminado.</p></div>
 </div>
-<p class="wrap copy">© 2026 Nexora</p>
+<p class="wrap copy">© 2026 NEXORA · CABA, ARGENTINA</p>
 </footer>
 <a class="wa" href="https://wa.me/541134259272?text=Hola%20Nexora%2C%20quiero%20un%20QR%20para%20mi%20negocio" aria-label="Escribinos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2 4.7 4.7 0 0 0 1 2.5 10.7 10.7 0 0 0 4.1 3.6c1.5.7 2.1.7 2.9.6a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"/></svg></a>
 <script src="js/main.js" defer></script>
