@@ -188,3 +188,6 @@ details p{margin:0 0 24px;color:var(--muted)}
 .card .btn{width:100%;justify-content:space-between}
 .card .btn::after{content:"→"}
 .split:has(> .card){align-items:stretch}
+
+/* Cartel de Netlify abajo a la izquierda, para no tapar el botón de WhatsApp */
+#nl-badge-frame{left:0!important;right:auto!important}
