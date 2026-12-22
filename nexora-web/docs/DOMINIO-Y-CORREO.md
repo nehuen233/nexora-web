@@ -18,8 +18,8 @@ Datos de infraestructura de la web de Nexora. **No guardes contraseñas en este 
 
 | Tipo | Nombre | Valor | Prio | Uso |
 |---|---|---|---|---|
-| A | @ | 2.57.91.91 | – | **Web** (parking de Hostinger, se reemplaza al publicar) |
-| CNAME | www | nexolinea.com | – | **Web** (se reemplaza al publicar) |
+| A | @ | 75.2.60.5 | – | **Web** (Netlify) |
+| CNAME | www | nexora-web-l0oo.netlify.app | – | **Web** (Netlify, redirige a nexolinea.com) |
 | MX | @ | mx.zoho.com | 10 | Correo |
 | MX | @ | mx2.zoho.com | 20 | Correo |
 | MX | @ | mx3.zoho.com | 50 | Correo |
@@ -28,7 +28,7 @@ Datos de infraestructura de la web de Nexora. **No guardes contraseñas en este 
 | TXT | _dmarc | v=DMARC1; p=none | – | Correo (DMARC) |
 | TXT | @ | zoho-verification=zb10041232.zmverify.zoho.com | – | Verificación de Zoho |
 
-⚠️ Al publicar la web **solo se cambian el A `@` y el CNAME `www`**. Nunca usar "Restablecer registros DNS" en Hostinger, porque borra la configuración del correo.
+⚠️ Para la web **solo se usan el A `@` y el CNAME `www`**. Nunca usar "Restablecer registros DNS" en Hostinger, porque borra la configuración del correo.
 
 ## Datos para usar en el sitio
 
@@ -36,21 +36,20 @@ Datos de infraestructura de la web de Nexora. **No guardes contraseñas en este 
 - URL canónica: `https://nexolinea.com`
 - Zona de trabajo: CABA, Argentina
 
-## Pasos para publicar
+## Publicación (hecha el 21/12/2026)
 
-El sitio es estático (sin backend ni formulario). Detalle en el `README.md`.
-
-1. **GitHub:** crear el repo vacío `nexora-web` y hacer `git push` (el repo local ya tiene commits).
-2. **Hosting gratis:** Cloudflare Pages o Netlify. Conectar el repo, build vacío, directorio de salida `frontend`.
-3. **Dominio:** agregar `nexolinea.com` y `www.nexolinea.com` en el panel del hosting y copiar los valores de DNS que te dé.
-4. **Hostinger:** editar **solo** el A `@` y el CNAME `www` con esos valores. No tocar MX ni TXT.
-5. Esperar la propagación (minutos a algunas horas). El hosting emite el certificado HTTPS automáticamente.
+- **Hosting:** Netlify, proyecto `nexora-web-l0oo` (app.netlify.com), conectado al repo de GitHub `nehuen233/nexora-web`.
+- **Publish directory:** `nexora-web/frontend` · sin build command.
+- **Visibilidad:** pública.
+- **Dominio:** `nexolinea.com` (principal) y `www.nexolinea.com` (redirige al principal).
+- **HTTPS:** certificado de Let's Encrypt, se renueva solo. Force HTTPS activado.
+- **Actualizar la web:** cada cambio que se sube a `main` en GitHub se publica solo.
 
 ## Pendientes
 
-- [ ] Ver todos los registros en verde en Zoho (Asignación de DNS → Verificar todos los registros)
+- [x] Ver todos los registros en verde en Zoho
 - [ ] Probar recepción: mandar un mail desde Gmail a nehuen@nexolinea.com
 - [ ] Pasar Zoho a Forever Free antes del 4/1/2027 (recordatorio en Calendar el 30/12)
-- [ ] Subir el repo a GitHub
-- [ ] Publicar la web y cambiar A / CNAME
+- [x] Subir el repo a GitHub
+- [x] Publicar la web y cambiar A / CNAME
 - [ ] (Opcional) Endurecer DMARC a `p=quarantine` cuando todo funcione
