@@ -17,7 +17,7 @@ if (btn && menu) {
 (() => {
   const f = document.getElementById('calc');
   if (!f) return;
-  const PRECIO_QR = 20000, PRECIO_FICHA = 5000;
+  const PRECIO_QR = 25000, PRECIO_FICHA = 5000;
   const cant = document.getElementById('calc-cant');
   const ficha = document.getElementById('calc-ficha');
   const money = (n) => '$' + n.toLocaleString('es-AR');
