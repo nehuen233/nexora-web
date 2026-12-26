@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nexolinea.com/</loc></url>
+  <url><loc>https://nexolinea.com/sala/</loc></url>
+  <url><loc>https://nexolinea.com/detalle-qr/</loc></url>
+  <url><loc>https://nexolinea.com/demo-gastro/</loc></url>
+  <url><loc>https://nexolinea.com/precios/</loc></url>
+  <url><loc>https://nexolinea.com/como-trabajamos/</loc></url>
+  <url><loc>https://nexolinea.com/preguntas/</loc></url>
+  <url><loc>https://nexolinea.com/contacto/</loc></url>
   <url><loc>https://nexolinea.com/servicios.html</loc></url>
   <url><loc>https://nexolinea.com/qr-para-negocios.html</loc></url>
-  <url><loc>https://nexolinea.com/como-trabajamos.html</loc></url>
-  <url><loc>https://nexolinea.com/contacto.html</loc></url>
 </urlset>

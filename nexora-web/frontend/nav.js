@@ -1,0 +1,6 @@
+(function(){var r=document.currentScript.dataset.root||'./';
+var items=[['Inicio',r],['Servicios 3D',r+'sala/'],['Detalle QR',r+'detalle-qr/'],['Demo',r+'demo-gastro/'],['Precios',r+'precios/'],['Cómo trabajamos',r+'como-trabajamos/'],['FAQ',r+'preguntas/'],['Contacto',r+'contacto/']];
+var cur=location.pathname.replace(/index\.html$/,'');
+var s=document.createElement('style');s.textContent='.nx-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:9999;display:flex;gap:4px;padding:4px;border-radius:99px;background:rgba(5,10,34,.72);backdrop-filter:blur(12px);border:1px solid rgba(156,182,240,.25);font:400 12px Inter,system-ui,sans-serif}.nx-nav a{color:#E8EEF0;text-decoration:none;padding:7px 13px;border-radius:99px;opacity:.8;white-space:nowrap}.nx-nav a.on{background:#E8EEF0;color:#050A22;opacity:1}@media(max-width:900px){.nx-nav{top:auto;bottom:10px;font-size:11px;max-width:calc(100vw - 16px);overflow-x:auto}.nx-nav a{padding:6px 9px}}';
+document.head.appendChild(s);var n=document.createElement('nav');n.className='nx-nav';
+items.forEach(function(it){var a=document.createElement('a');a.href=it[1];a.textContent=it[0];var u=new URL(it[1],location.href).pathname;if(u===cur)a.className='on';n.appendChild(a)});document.body.appendChild(n)})();
