@@ -1,3 +1,8 @@
-/contacto.html        /contacto/          301!
-/como-trabajamos.html /como-trabajamos/   301!
-/index.html           /                   301!
+/servicios /precios/ 301
+/servicios.html /precios/ 301
+/qr-para-negocios /precios/ 301
+/qr-para-negocios.html /precios/ 301
+/demo-menu /demo-gastro/ 301
+/demo-menu.html /demo-gastro/ 301
+/como-trabajamos.html /como-trabajamos/ 301
+/contacto.html /contacto/ 301
