@@ -54,6 +54,17 @@
   n.append(t, l, link('WhatsApp', WA, 'nx-wa'));
   document.body.appendChild(n);
 
+  // Cartel de Netlify: más chico (75%) y sin tapar textos ni el menú. Si se apaga en Netlify, esto no hace nada.
+  if (esHome) document.body.classList.add('nx-home');
+  var nb = document.createElement('style');
+  nb.textContent =
+    '#nl-badge-frame{left:0!important;right:auto!important;transform:scale(.75)!important;transform-origin:0 100%!important;z-index:9998!important}' +
+    '.nx-home #nl-badge-frame{left:auto!important;right:0!important;transform-origin:100% 100%!important}' +
+    '@media(max-width:600px){body:not(.nx-home) #nl-badge-frame{bottom:calc(62px + env(safe-area-inset-bottom))!important}body:has(.nx-nav.det) #nl-badge-frame{bottom:108px!important}body:has(.nx-nav.sala) #nl-badge-frame{bottom:0!important}}' +
+    '@media(max-width:820px){body:has(.nx-nav.sala) #nl-badge-frame{left:calc(50% - 70px)!important;bottom:-4px!important}body:has(#nl-badge-frame) .reveal{margin-bottom:12px}}' +
+    '@media(min-width:821px){body:has(#nl-badge-frame) .model{margin-bottom:28px}}';
+  document.head.appendChild(nb);
+
   // Versión simple para navegadores sin WebGL
   if (usa3D) {
     var ok = false;

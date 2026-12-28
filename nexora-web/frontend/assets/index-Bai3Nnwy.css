@@ -3,3 +3,8 @@
 .nx-cta{padding:15px 20px}._restart_1iq1o_33{padding:14px 0;margin:-14px 0}
 @media(max-width:359px){._header_1iq1o_5 .t-label{white-space:normal;max-width:125px;line-height:1.25}}
 @media(max-height:500px) and (min-width:601px){:root{--size-display:34px;--final-line-bottom:74px;--final-text-bottom:82px}._materialText_1iq1o_31{bottom:132px}}
+
+/* Sube los textos de abajo de la portada mientras esté el cartel de Netlify */
+body:has(#nl-badge-frame) ._ui_1iq1o_1{bottom:28px}
+body:has(#nl-badge-frame) ._heroShade_1iq1o_20{bottom:-28px}
+@media(max-width:760px){body:has(#nl-badge-frame) ._ui_1iq1o_1{bottom:36px}body:has(#nl-badge-frame) ._heroShade_1iq1o_20{bottom:-36px}}
