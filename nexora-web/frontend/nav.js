@@ -1,7 +1,7 @@
 (function () {
   var r = document.currentScript.dataset.root || './';
   var WA = 'https://wa.me/5491134259272?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20de%20Nexora';
-  var items = [['Inicio', r], ['Servicios 3D', r + 'sala/'], ['Detalle QR', r + 'detalle-qr/'], ['Demo', r + 'demo-gastro/'], ['Precios', r + 'precios/'], ['Cómo trabajamos', r + 'como-trabajamos/'], ['FAQ', r + 'preguntas/'], ['Contacto', r + 'contacto/']];
+  var items = [['Inicio', r], ['Servicios 3D', r + 'sala/'], ['Detalle QR', r + 'detalle-qr/'], ['Demo', r + 'demo-gastro/'], ['Demo café 3D', r + 'demo-cafe/'], ['Precios', r + 'precios/'], ['Cómo trabajamos', r + 'como-trabajamos/'], ['FAQ', r + 'preguntas/'], ['Contacto', r + 'contacto/']];
   var cur = location.pathname.replace(/index\.html$/, '');
   var esDemo = /\/demo-gastro\/$/.test(cur);
   var esSala = /\/sala\/$/.test(cur);
