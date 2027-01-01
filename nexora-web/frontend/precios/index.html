@@ -132,18 +132,38 @@ h3{font-family:'Archivo Variable',sans-serif;font-stretch:125%;font-weight:400;l
 details{border:1px solid var(--line);background:var(--glass);border-radius:18px;padding:0 24px;margin-bottom:10px;max-width:760px}
 summary{cursor:pointer;padding:20px 0;font-size:16px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--lime);font-size:22px;line-height:1}details[open] summary::after{content:"–"}
 details p{padding:0 0 22px;font-size:14px;line-height:1.7;opacity:.85}
-details a{color:var(--ice)}</style></head>
-<body><div class="aurora"></div><main><p class="tag">Precios</p><h1>Precios claros, <em>sin sorpresas.</em></h1>
+details a{color:var(--ice)}
+/* Prueba: legibilidad, botón por servicio y cartel de Netlify */
+.lead{font-size:18px;max-width:34em;opacity:.92}
+h1{letter-spacing:-.04em;text-wrap:balance}
+.card{padding:28px 26px}.card h2{line-height:1.12}
+.price{font-variant-numeric:tabular-nums}.price small{font-size:14px;line-height:1.4;opacity:.92;color:var(--ink);margin-top:6px}
+.badge{font-size:13px}ul{font-size:16px;line-height:1.55;opacity:1}li+li{margin-top:5px}li::marker{color:var(--ice)}
+.cta{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:99px;border:1px solid rgba(156,182,240,.55);color:var(--ink);font-size:16px;font-weight:600;text-decoration:none;transition:background .2s,border-color .2s}
+.cta:hover{background:rgba(156,182,240,.18);border-color:var(--ice)}.rec .cta{background:var(--lime);border-color:var(--lime);color:#0b1200}.rec .cta:hover,.pill:hover{background:#d8ff5c}
+.card ul{margin-bottom:10px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
+.notes .note{margin:0;padding:0;border:0;border-radius:0;max-width:none;font-size:16px;line-height:1.6;opacity:1}
+.notes .note b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+.notes .note:first-child{grid-column:1/-1;font-size:17px}
+.pill{font-size:16px}
+@media(max-width:700px){.notes{grid-template-columns:1fr}.pill{display:block;text-align:center}body{padding-left:20px;padding-right:20px;padding-bottom:130px}}
+@media(max-width:600px){html body .nx-nav{bottom:calc(30px + env(safe-area-inset-bottom))}
+html body:not(.nx-home) #nl-badge-frame{left:50%!important;bottom:calc(-5px + env(safe-area-inset-bottom))!important;transform:translateX(-50%) scale(.6)!important;transform-origin:50% 100%!important}
+body::before{content:"";position:fixed;left:0;right:0;bottom:0;height:104px;z-index:60;pointer-events:none;background:linear-gradient(transparent,var(--bg) 62%)}}
+@media(prefers-reduced-motion:reduce){.cta{transition:none}}</style></head>
+<body><div class="aurora"></div><main><h1>Precios claros, <em>sin sorpresas.</em></h1>
 <p class="lead">El QR tiene precio fijo. La web se presupuesta en 24 h y la app o el agente de WhatsApp, en 48 h.</p>
 <div class="grid">
 <div class="card"><h2>QR para tu local</h2><div class="price">$25.000<small>pago único · +$5.000 si incluye la ficha de Google</small></div>
-<ul><li>Diseño de la carta</li><li>Cartel impreso</li><li>Primera carga del menú</li><li>Entrega en menos de una semana</li></ul></div>
+<ul><li>Diseño de la carta</li><li>Cartel impreso</li><li>Primera carga del menú</li><li>Entrega en menos de una semana</li></ul><a class="cta" href="https://wa.me/5491134259272?text=Hola%20Nexora%2C%20quiero%20un%20QR%20para%20mi%20local." target="_blank" rel="noopener">Pedir mi QR</a></div>
 <div class="card rec"><span class="badge">Recomendado</span><h2>Web para tu local</h2><div class="price">A medida<small>según las páginas que necesites</small></div>
-<ul><li>Hasta 6 páginas</li><li>Reservas por WhatsApp</li><li>Botón de WhatsApp</li><li>Dominio y hosting el primer año</li><li>Presupuesto en 24 h</li></ul></div>
+<ul><li>Hasta 6 páginas</li><li>Reservas por WhatsApp</li><li>Botón de WhatsApp</li><li>Dominio y hosting el primer año</li><li>Presupuesto en 24 h</li></ul><a class="cta" href="https://wa.me/5491134259272?text=Hola%20Nexora%2C%20quiero%20un%20presupuesto%20de%20una%20web%20para%20mi%20local." target="_blank" rel="noopener">Pedir presupuesto</a></div>
 <div class="card"><h2>App o agente de WhatsApp</h2><div class="price">A medida<small>cotización en 48 h</small></div>
-<ul><li>Relevamiento de cómo trabaja el local</li><li>Integración con la API oficial de Meta</li><li>Soporte mensual opcional</li><li>Llamada de 15 minutos gratis</li></ul></div>
+<ul><li>Relevamiento de cómo trabaja el local</li><li>Integración con la API oficial de Meta</li><li>Soporte mensual opcional</li><li>Llamada de 15 minutos gratis</li></ul><a class="cta" href="https://wa.me/5491134259272?text=Hola%20Nexora%2C%20quiero%20agendar%20la%20llamada%20de%2015%20minutos%20por%20una%20app%20o%20un%20agente%20de%20WhatsApp." target="_blank" rel="noopener">Agendar la llamada</a></div>
 </div>
-<div class="note"><b>Web con animación 3D.</b> A medida, presupuesto en 48 h. <a href="../demo-cafe/" style="color:var(--ice)">Mirá la demo del café</a>.</div>
+<div class="notes"><div class="note"><b>Web con animación 3D.</b> A medida, presupuesto en 48 h. <a href="../demo-cafe/" style="color:var(--ice)">Mirá la demo del café</a>.</div>
 <div class="note"><b>Panel del QR.</b> Te pasamos un link a un panel para cambiar platos y precios. El link dura 3 semanas; un link nuevo para la actualización del mes es gratis. Si necesitás uno antes de que termine el mes porque el anterior venció, cuesta $5.000.</div>
-<div class="note"><b>Condiciones.</b> Precios en pesos, precio final sin IVA discriminado. Pagás en efectivo, con tarjeta o con Mercado Pago. Los presupuestos son válidos por 15 días. Trabajamos en CABA.</div>
+<div class="note"><b>Condiciones.</b> Precios en pesos, precio final sin IVA discriminado. Pagás en efectivo, con tarjeta o con Mercado Pago. Los presupuestos son válidos por 15 días. Trabajamos en CABA.</div></div>
 <a class="pill" href="https://wa.me/5491134259272?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20de%20Nexora" target="_blank" rel="noopener">Pedí tu presupuesto</a></main><script src="../nav.js" data-root="../"></script></body></html>
